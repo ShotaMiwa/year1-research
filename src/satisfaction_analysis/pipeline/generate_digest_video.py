@@ -261,8 +261,9 @@ def main():
     segments = segment_stream_with_topic_model(args.vtt, args.chat, args.checkpoint)
 
     # Step 2: 特徴量抽出
-    print("[Step 2] 全セグメントの特徴量抽出中...")
-    extractor = UnifiedFeatureExtractor()
+    device_str = "cuda" if torch.cuda.is_available() else "cpu"
+    print(f"[Step 2] 全セグメントの特徴量抽出中 ({device_str}, 全{len(segments)}件)...")
+    extractor = UnifiedFeatureExtractor(device=device_str)
     o_chats = parse_live_chat_json(args.chat)
     o_subs, o_tokens = parse_vtt_subtitles(args.vtt)
     feat_rows: List[Dict] = []
@@ -272,6 +273,8 @@ def main():
         feats["start_sec"] = round(s, 2)
         feats["end_sec"] = round(e, 2)
         feat_rows.append(feats)
+        if idx % 50 == 0 or idx == len(segments):
+            print(f"[Step 2] 進捗: {idx}/{len(segments)} セグメント完了")
     df_feats = pd.DataFrame(feat_rows)
 
     # Step 3: 満足度分類
