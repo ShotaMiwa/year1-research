@@ -1,0 +1,22 @@
+category,feature_set,n_features,features_en,dt_best_depth,dt_best_leaf,dt_73cv_acc,dt_transfer_corr,dt_transfer_acc,rf_best_depth,rf_best_leaf,rf_73cv_acc,rf_transfer_corr,rf_transfer_acc
+ベースライン,全11特徴量,11,comment_rate+grass_ratio+question_ratio+exclamation_ratio+sentiment_polarity+comment_vocab_diversity+comment_semantic_variance+subtitle_sentiment_polarity+speech_rate+sub_comment_similarity+segment_length_sec,3,5,51.18,12,52.2,5,1,45.71,16,69.6
+PI上位累積,PI Top-1 (疑問比率),1,question_ratio,5,5,59.24,8,34.8,5,4,59.28,11,47.8
+PI上位累積,PI Top-2 (疑問比率+発話速度),2,question_ratio+speech_rate,2,1,58.17,10,43.5,1,4,57.64,11,47.8
+PI上位累積,PI Top-3 (疑問比率+発話速度+動画尺),3,question_ratio+speech_rate+segment_length_sec,2,3,55.43,10,43.5,5,4,55.68,12,52.2
+PI上位累積,PI Top-4 (疑問比率+発話速度+動画尺+コメント感情極性),4,question_ratio+speech_rate+segment_length_sec+sentiment_polarity,None,1,56.11,8,34.8,5,1,58.65,10,43.5
+PI上位累積,PI Top-5 (疑問比率+発話速度+動画尺+コメント感情極性+草率),5,question_ratio+speech_rate+segment_length_sec+sentiment_polarity+grass_ratio,1,5,55.39,10,43.5,None,2,57.3,11,47.8
+PI上位4_2変数,PI上位4組合せ(2変数): 疑問比率+動画尺,2,question_ratio+segment_length_sec,None,2,60.19,10,43.5,None,2,63.71,11,47.8
+PI上位4_2変数,PI上位4組合せ(2変数): 疑問比率+コメント感情極性,2,question_ratio+sentiment_polarity,4,5,54.5,9,39.1,5,1,49.31,12,52.2
+PI上位4_2変数,PI上位4組合せ(2変数): 発話速度+動画尺,2,speech_rate+segment_length_sec,2,2,58.19,10,43.5,3,2,57.75,9,39.1
+PI上位4_2変数,PI上位4組合せ(2変数): 発話速度+コメント感情極性,2,speech_rate+sentiment_polarity,None,2,64.42,11,47.8,5,1,63.85,13,56.5
+PI上位4_2変数,PI上位4組合せ(2変数): 動画尺+コメント感情極性,2,segment_length_sec+sentiment_polarity,None,1,53.49,14,60.9,5,1,52.3,12,52.2
+PI上位4_3変数,PI上位4組合せ(3変数): 疑問比率+発話速度+コメント感情極性,3,question_ratio+speech_rate+sentiment_polarity,4,1,59.24,12,52.2,None,1,56.74,10,43.5
+PI上位4_3変数,PI上位4組合せ(3変数): 疑問比率+動画尺+コメント感情極性,3,question_ratio+segment_length_sec+sentiment_polarity,None,1,55.62,15,65.2,5,1,60.02,12,52.2
+PI上位4_3変数,PI上位4組合せ(3変数): 発話速度+動画尺+コメント感情極性,3,speech_rate+segment_length_sec+sentiment_polarity,1,5,57.1,10,43.5,3,1,61.71,11,47.8
+従来コア比較(PI重複),疑問比率単体,1,question_ratio,5,5,59.24,8,34.8,5,4,59.28,11,47.8
+従来コア比較,動画尺単体,1,segment_length_sec,None,2,56.93,12,52.2,None,1,52.7,15,65.2
+従来コア比較,コメント意味分散単体,1,comment_semantic_variance,1,1,57.6,14,60.9,5,2,56.4,13,56.5
+従来コア比較(PI重複),疑問比率+動画尺,2,question_ratio+segment_length_sec,None,2,60.19,10,43.5,None,2,63.71,11,47.8
+従来コア比較,動画尺+コメント意味分散,2,segment_length_sec+comment_semantic_variance,1,5,52.1,14,60.9,5,4,52.8,16,69.6
+従来コア比較,疑問比率+コメント意味分散,2,question_ratio+comment_semantic_variance,5,5,54.78,9,39.1,2,4,54.61,14,60.9
+従来コア比較,疑問比率+動画尺+コメント意味分散,3,question_ratio+segment_length_sec+comment_semantic_variance,None,3,54.7,18,78.3,5,4,58.19,16,69.6

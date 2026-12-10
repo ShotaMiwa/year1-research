@@ -1,0 +1,15 @@
+category,feature_set,n_features,features_en,dt_best_depth,dt_best_leaf,dt_73cv_acc,dt_transfer_corr,dt_transfer_acc
+ベースライン,全11特徴量,11,comment_rate+grass_ratio+question_ratio+exclamation_ratio+sentiment_polarity+comment_vocab_diversity+comment_semantic_variance+subtitle_sentiment_polarity+speech_rate+sub_comment_similarity+segment_length_sec,3,5,51.18,12,52.2
+DT-PI上位累積,DT-PI Top-1 (発話速度),1,speech_rate,2,1,63.43,10,43.5
+DT-PI上位累積,DT-PI Top-2 (発話速度+動画尺),2,speech_rate+segment_length_sec,2,2,58.19,10,43.5
+DT-PI上位累積,DT-PI Top-3 (発話速度+動画尺+感嘆符率),3,speech_rate+segment_length_sec+exclamation_ratio,1,5,57.1,10,43.5
+DT-PI上位累積,DT-PI Top-4 (発話速度+動画尺+感嘆符率+語彙多様性(TTR)),4,speech_rate+segment_length_sec+exclamation_ratio+comment_vocab_diversity,2,3,57.77,10,43.5
+DT-PI上位累積,DT-PI Top-5 (発話速度+動画尺+感嘆符率+語彙多様性(TTR)+疑問比率),5,speech_rate+segment_length_sec+exclamation_ratio+comment_vocab_diversity+question_ratio,2,3,55.92,10,43.5
+DT-PI上位4_2変数,DT-PI上位4組合せ(2変数): 発話速度+感嘆符率,2,speech_rate+exclamation_ratio,2,2,61.98,10,43.5
+DT-PI上位4_2変数,DT-PI上位4組合せ(2変数): 発話速度+語彙多様性(TTR),2,speech_rate+comment_vocab_diversity,2,5,58.91,10,43.5
+DT-PI上位4_2変数,DT-PI上位4組合せ(2変数): 動画尺+感嘆符率,2,segment_length_sec+exclamation_ratio,None,3,53.68,7,30.4
+DT-PI上位4_2変数,DT-PI上位4組合せ(2変数): 動画尺+語彙多様性(TTR),2,segment_length_sec+comment_vocab_diversity,1,5,52.51,13,56.5
+DT-PI上位4_2変数,DT-PI上位4組合せ(2変数): 感嘆符率+語彙多様性(TTR),2,exclamation_ratio+comment_vocab_diversity,3,5,51.5,13,56.5
+DT-PI上位4_3変数,DT-PI上位4組合せ(3変数): 発話速度+動画尺+語彙多様性(TTR),3,speech_rate+segment_length_sec+comment_vocab_diversity,2,3,58.34,10,43.5
+DT-PI上位4_3変数,DT-PI上位4組合せ(3変数): 発話速度+感嘆符率+語彙多様性(TTR),3,speech_rate+exclamation_ratio+comment_vocab_diversity,2,5,58.3,9,39.1
+DT-PI上位4_3変数,DT-PI上位4組合せ(3変数): 動画尺+感嘆符率+語彙多様性(TTR),3,segment_length_sec+exclamation_ratio+comment_vocab_diversity,4,5,51.47,13,56.5

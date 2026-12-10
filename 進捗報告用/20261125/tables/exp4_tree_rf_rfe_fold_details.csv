@@ -1,0 +1,70 @@
+﻿model,fold,test_index,true_label,predicted_label,is_correct,selected_k,selected_features,selected_features_jp,inner_cv_accuracy,inner_cv_correct
+DecisionTree_depth1,1,0,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,2,1,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth1,3,2,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,4,3,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth1,5,4,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,6,5,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,7,6,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth1,8,7,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,9,8,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,10,9,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,11,10,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,12,11,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,13,12,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,14,13,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,15,14,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,16,15,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,17,16,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,18,17,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,19,18,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth1,20,19,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,21,20,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth1,22,21,0,1,0,1,speech_rate,発話速度,0.6818181818181818,15/22
+DecisionTree_depth1,23,22,1,0,0,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,1,0,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,2,1,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,3,2,1,0,0,2,comment_semantic_variance + segment_length_sec,コメント意味分散 ＋ 動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,4,3,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,5,4,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,6,5,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,7,6,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,8,7,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,9,8,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,10,9,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,11,10,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,12,11,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,13,12,1,0,0,2,exclamation_ratio + segment_length_sec,感嘆符率 ＋ 動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,14,13,0,0,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,15,14,1,0,0,2,comment_semantic_variance + segment_length_sec,コメント意味分散 ＋ 動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,16,15,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,17,16,0,1,0,1,question_ratio,疑問比率,0.7272727272727273,16/22
+DecisionTree_depth2,18,17,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,19,18,0,1,0,1,segment_length_sec,動画尺,0.8181818181818182,18/22
+DecisionTree_depth2,20,19,0,1,0,1,question_ratio,疑問比率,0.7272727272727273,16/22
+DecisionTree_depth2,21,20,1,1,1,1,segment_length_sec,動画尺,0.7727272727272727,17/22
+DecisionTree_depth2,22,21,0,1,0,1,speech_rate,発話速度,0.6818181818181818,15/22
+DecisionTree_depth2,23,22,1,0,0,2,exclamation_ratio + segment_length_sec,感嘆符率 ＋ 動画尺,0.8181818181818182,18/22
+RandomForest_depth3,1,0,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,2,1,0,1,0,4,question_ratio + exclamation_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 感嘆符率 ＋ 発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,3,2,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,4,3,0,1,0,9,comment_rate + grass_ratio + question_ratio + sentiment_polarity + comment_vocab_diversity + comment_semantic_variance + subtitle_sentiment_polarity + speech_rate + segment_length_sec,コメント密度 ＋ 草率 ＋ 疑問比率 ＋ コメント感情極性 ＋ 語彙多様性(TTR) ＋ コメント意味分散 ＋ 字幕感情極性 ＋ 発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,5,4,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,6,5,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,7,6,0,0,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,8,7,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,9,8,1,0,0,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,10,9,1,1,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,11,10,0,0,1,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.6818181818181818,15/22
+RandomForest_depth3,12,11,1,0,0,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,13,12,1,0,0,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,14,13,0,0,1,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,15,14,1,1,1,4,question_ratio + comment_semantic_variance + speech_rate + segment_length_sec,疑問比率 ＋ コメント意味分散 ＋ 発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,16,15,1,1,1,7,comment_rate + grass_ratio + question_ratio + exclamation_ratio + speech_rate + sub_comment_similarity + segment_length_sec,コメント密度 ＋ 草率 ＋ 疑問比率 ＋ 感嘆符率 ＋ 発話速度 ＋ 字幕コメント類似度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,17,16,0,1,0,8,comment_rate + grass_ratio + question_ratio + exclamation_ratio + sentiment_polarity + comment_semantic_variance + speech_rate + segment_length_sec,コメント密度 ＋ 草率 ＋ 疑問比率 ＋ 感嘆符率 ＋ コメント感情極性 ＋ コメント意味分散 ＋ 発話速度 ＋ 動画尺,0.8181818181818182,18/22
+RandomForest_depth3,18,17,1,1,1,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.6818181818181818,15/22
+RandomForest_depth3,19,18,0,1,0,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,20,19,0,0,1,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,21,20,1,1,1,6,grass_ratio + question_ratio + exclamation_ratio + sentiment_polarity + speech_rate + segment_length_sec,草率 ＋ 疑問比率 ＋ 感嘆符率 ＋ コメント感情極性 ＋ 発話速度 ＋ 動画尺,0.7272727272727273,16/22
+RandomForest_depth3,22,21,0,1,0,3,question_ratio + speech_rate + segment_length_sec,疑問比率 ＋ 発話速度 ＋ 動画尺,0.7727272727272727,17/22
+RandomForest_depth3,23,22,1,0,0,2,speech_rate + segment_length_sec,発話速度 ＋ 動画尺,0.7272727272727273,16/22

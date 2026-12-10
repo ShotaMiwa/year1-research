@@ -1,0 +1,11 @@
+feature,feature_jp,perm_imp_mean,perm_imp_std,rank
+speech_rate,発話速度,0.02544761904761905,0.06892778830051055,1
+comment_semantic_variance,コメント意味分散,0.0015999999999999986,0.030506794157956325,2
+grass_ratio,草率,0.0,0.0,3
+comment_rate,コメント密度,0.0,0.0,4
+sentiment_polarity,コメント感情極性,0.0,0.0,5
+exclamation_ratio,感嘆符率,0.0,0.0,6
+sub_comment_similarity,字幕コメント類似度,0.0,0.0,7
+subtitle_sentiment_polarity,字幕感情極性,0.0,0.0,8
+segment_length_sec,動画尺,-0.009485714285714283,0.03208320249111936,9
+question_ratio,疑問比率,-0.019257142857142858,0.06553157207617952,10

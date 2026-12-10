@@ -35,3 +35,6 @@ data/raw/chat/*.jsonl
 !data/raw/chat/shorts_playlist_all.jsonl
 data/raw/chat/*.log
 data/raw/chat/*.live_chat.json*
+
+# 学習済みモデルファイル（大容量のためGit管理から除外）
+models/

@@ -1,0 +1,3 @@
+model,all10_transfer,nested_rfe_23,nested_avg_k,rfe73_k,rfe73_cv,rfe73_transfer,rfe73_feats
+Linear SVM,15/23 (65.2%),15/23 (65.2%),3.6,3,53.7%,12/23 (52.2%),草率+コメント意味分散+動画尺
+Logistic Regression,13/23 (56.5%),18/23 (78.3%),2.9,1,56.3%,16/23 (69.6%),動画尺
